@@ -143,6 +143,11 @@ del sistema operativo a GitOps, con cada decisión de diseño documentada.
 | [adk-agent-workflow](https://github.com/teo-devops/adk-agent-workflow) | `ai-agents` · `gemini` · `google-adk` | Labs de Google ADK: de un agente simple a workflows deterministas y multi-agente |
 | [mcp_pg_admin_docker](https://github.com/teo-devops/mcp_pg_admin_docker) | `docker` · `mcp` · `model-context-protocol` | Lab dockerizado de PostgreSQL y pgAdmin para ensenar integracion via Model Context Protocol |
 
+**En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
+equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
+lo convierte en vídeos listos para cada red social, con personas aprobando en cada paso. Temporal coordina,
+el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
+
 </details>
 
 <details>
