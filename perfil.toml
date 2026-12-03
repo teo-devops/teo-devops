@@ -95,6 +95,12 @@ nombre = "Data Engineering"
 [areas.ai-engineering]
 emoji = "🤖"
 nombre = "AI Engineering"
+nota = """
+**En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
+equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
+lo convierte en vídeos listos para cada red social, con personas aprobando en cada paso. Temporal coordina,
+el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
+"""
 
 [areas.devops]
 emoji = "🔧"
