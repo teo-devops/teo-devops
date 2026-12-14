@@ -10,20 +10,20 @@ usuario = "teo-devops"
 topics_ocultos = ["dataspaces", "master-bigdata", "learning", "teaching"]
 
 cabecera = """
-## Platform engineer · Data spaces
+## Platform & AI engineer
 
-**I build and test data space platforms end to end: from the Eclipse EDC base to the data that arrives.**
-Construyo y pruebo plataformas de espacios de datos de punta a punta, y opero los clústeres Kubernetes sobre bare metal en los que corren.
+**I design, build and document platforms that run for real: Kubernetes on bare metal with GitOps and IaC, MLOps and AI agents, and data spaces on Eclipse EDC.**
+Diseño, construyo y documento plataformas: Kubernetes sobre bare metal con GitOps e IaC, MLOps y agentes de IA, y espacios de datos con EDC, que hoy son mi foco principal.
 
 [📘 Casebook](https://teo-devops.github.io/platform-casebook/) · [💼 LinkedIn](https://www.linkedin.com/in/mateogilmartinez/) · [💚 Sponsor](https://github.com/sponsors/teo-devops) · [🧪 dataspace-labs](https://github.com/dataspace-labs)
 
-| Lo que puedo demostrar | Dónde |
-|---|---|
-| Una plataforma EDC completa (identidad DCP, tres vías de datos, catálogo federado) que se levanta con un comando y pasa sus pruebas | dataspace-labs |
-| Un TCK propio de interoperabilidad: DSP 2025-1, DCP 1.0 y que el dato llega entero | dataspace-tck |
-| Cambios reales de plataforma escritos como informes de auditoría, con runbooks y labs | [platform-casebook](https://github.com/teo-devops/platform-casebook) |
+| Línea | Lo que puedo demostrar | Dónde |
+|---|---|---|
+| **Plataforma** | Clústeres Kubernetes y Proxmox desde bare metal, con GitOps, IaC, backups probados y cambios reales escritos como informes de auditoría | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
+| **IA y MLOps** | Agentes declarativos con MCP y A2A, y un ciclo de reentrenamiento continuo cerrado sobre GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
+| **Espacios de datos** | Una plataforma EDC completa (identidad DCP, tres vías de datos, catálogo federado) que se levanta con un comando, y un TCK propio de interoperabilidad | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
 
-`EDC` · `DSP 2025-1` · `DCP` · `Go` · `Java` · `Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · MSc Big Data & AI (en curso)
+`Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc Big Data & AI (en curso)
 """
 
 # Bloque bajo la cabecera para el proyecto en foco. Puede describir trabajo privado:
@@ -55,14 +55,14 @@ Una plataforma propia sobre [Eclipse Dataspace Components](https://github.com/ec
 
 </details>
 
-### 💚 Apoya el proyecto o trabaja conmigo
+### 💚 Apoya el trabajo o trabaja conmigo
 
 - **[GitHub Sponsors](https://github.com/sponsors/teo-devops)** paga el servidor del TCK y el tiempo para seguir las versiones de DSP y DCP. Desde 15 $/mes tienes acceso a **dataspace-labs**: espacios de datos reproducibles en kind (EDC, identidad DCP y las tres vías de datos) y los casos nuevos del TCK antes de que sean públicos. El dinero nunca cambia lo que comprueba el TCK.
-- **Consultoría con alcance y precio cerrados:** comprobación de interoperabilidad de tu conector, revisión de arquitectura de tu espacio de datos, taller práctico de EDC o revisión de plataforma (Kubernetes, GitOps, backups). Sin guardias ni bolsas de horas. Escríbeme por [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
+- **Consultoría con alcance y precio cerrados:** revisión de plataforma (Kubernetes, GitOps, IaC, backups), revisión de MLOps o de plataformas de agentes, comprobación de interoperabilidad de un conector, revisión de arquitectura de un espacio de datos y talleres prácticos. Sin guardias ni bolsas de horas. Escríbeme por [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
 """
 
 # Los destacados, en orden. La descripción sale del repo.
-destacados = ["platform-casebook", "agent-platform", "mlops-ct-platform", "Argo-cd-Labs", "NYC-Spark-Mobility", "Kubernetes-Backup-Tool", "adk-agent-workflow"]
+destacados = ["platform-casebook", "platform-proxmox", "pve-platform-iac", "agent-platform", "mlops-ct-platform", "Argo-cd-Labs"]
 
 # Las áreas, en el orden en que se listan. La clave es el topic sin el prefijo `area-`.
 # Un área que exista como topic y no esté aquí se añade al final con su nombre en crudo.
@@ -81,6 +81,20 @@ en Go, el generador dsgen y sus MVP, el TCK de interoperabilidad, freezer y skil
 **en privado**. Los patrocinadores tienen labs reproducibles de la plataforma en **dataspace-labs**.
 """
 
+[areas.kubernetes]
+emoji = "☸️"
+nombre = "Kubernetes y plataforma"
+intro = """
+Clústeres que se operan de verdad: GitOps con Argo CD, backups con restauración probada, observabilidad, y los cambios reales escritos como casos de auditoría.
+"""
+
+[areas.iac]
+emoji = "🏗️"
+nombre = "IaC"
+intro = """
+De bare metal a un clúster Proxmox con un inventario de Ansible, y VMs de autoservicio por PR con Terraform.
+"""
+
 [areas.homelab]
 emoji = "🏠"
 nombre = "Homelab"
@@ -89,21 +103,12 @@ Laboratorios en casa sobre hardware propio, construidos por fases y explicados p
 del sistema operativo a GitOps, con cada decisión de diseño documentada.
 """
 
-[areas.kubernetes]
-emoji = "☸️"
-nombre = "Kubernetes"
-
-[areas.mlops]
-emoji = "📈"
-nombre = "MLOps"
-
-[areas.data-engineering]
-emoji = "🗄️"
-nombre = "Data Engineering"
-
 [areas.ai-engineering]
 emoji = "🤖"
 nombre = "AI Engineering"
+intro = """
+Agentes de IA como plataforma: declarativos, con MCP y A2A, observables y desplegados en Kubernetes.
+"""
 nota = """
 **En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
 equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
@@ -111,13 +116,20 @@ lo convierte en vídeos listos para cada red social, con personas aprobando en c
 el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
 """
 
+[areas.mlops]
+emoji = "📈"
+nombre = "ML y MLOps"
+intro = """
+Del notebook al ciclo de reentrenamiento continuo: tracking, registro, serving y detección de deriva.
+"""
+
+[areas.data-engineering]
+emoji = "🗄️"
+nombre = "Data Engineering"
+
 [areas.devops]
 emoji = "🔧"
 nombre = "DevOps"
-
-[areas.iac]
-emoji = "🏗️"
-nombre = "IaC"
 
 [areas.testing]
 emoji = "🧪"
