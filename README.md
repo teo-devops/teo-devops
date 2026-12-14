@@ -8,7 +8,7 @@
 |---|---|---|
 | **Platform** | Kubernetes and Proxmox clusters from bare metal, with GitOps, IaC, tested backups and real changes written up as audit reports | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
 | **AI and MLOps** | Declarative agents with MCP and A2A, and a closed continuous-training loop on GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
-| **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
+| **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · [dataspace-tck](https://github.com/teo-devops/dataspace-tck) |
 
 `Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc in Big Data & AI (in progress)
 
@@ -24,7 +24,7 @@ My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc
 | **Runtimes** | Control plane, IdentityHub and credential issuer, one image each |
 | **Data planes in Go** | Envoy Gateway (PULL) and Bento (PUSH and PULL) over Data Plane Signaling |
 | **dsgen** | A complete data space from a single YAML file |
-| **dataspace-tck** | Test your connector without deploying a second one: protocol, credentials, and the data arriving whole |
+| **[dataspace-tck](https://github.com/teo-devops/dataspace-tck)** | Test your connector without deploying a second one: protocol, credentials, and the data arriving whole |
 | **GitOps** | Every piece is an Argo CD workload on [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
 
 `Go` · `Java` · `Python` · `Kubernetes` · `Argo CD` · `DSP 2025-1` · `DCP`
@@ -49,6 +49,7 @@ My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc
 
 ### Destacados
 
+- **[dataspace-tck](https://github.com/teo-devops/dataspace-tck)** — Interoperability check for data space connectors: joins the data space as a participant and tests DSP 2025-1, DCP and data transfers, with evidence and nothing retained. Not an official TCK.
 - **[platform-casebook](https://github.com/teo-devops/platform-casebook)** — Real platform-engineering changes (Kubernetes, bare metal, Proxmox, IaC, MLOps) written as audit and consulting reports, with runbooks and labs to repeat them.
 - **[platform-proxmox](https://github.com/teo-devops/platform-proxmox)** — From bare metal to a Proxmox VE cluster of 2..N nodes with one Ansible inventory: unattended install, ZFS, network with rollback, cluster, QDevice, backups. Beta.
 - **[pve-platform-iac](https://github.com/teo-devops/pve-platform-iac)** — GitOps self-service VMs for in-house teams on Proxmox VE: YAML requests → reviewed PR → Terraform (bpg/proxmox) + Ansible. Beta.
@@ -62,7 +63,7 @@ Each area is a filterable topic and a browsable list.
 
 | Area | Repos | Browse |
 |---|---|---|
-| 🌐 **Data spaces** | 2 | [list](https://github.com/stars/teo-devops/lists/dataspaces) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-dataspaces&type=repositories) |
+| 🌐 **Data spaces** | 3 | [list](https://github.com/stars/teo-devops/lists/dataspaces) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-dataspaces&type=repositories) |
 | ☸️ **Kubernetes and platform** | 5 | [list](https://github.com/stars/teo-devops/lists/kubernetes) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-kubernetes&type=repositories) |
 | 🏗️ **IaC** | 3 | [list](https://github.com/stars/teo-devops/lists/iac) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-iac&type=repositories) |
 | 🏠 **Homelab** | 1 | [list](https://github.com/stars/teo-devops/lists/homelab) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-homelab&type=repositories) |
@@ -73,7 +74,7 @@ Each area is a filterable topic and a browsable list.
 | 🧪 **Testing** | 3 | [list](https://github.com/stars/teo-devops/lists/testing) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-testing&type=repositories) |
 
 <details>
-<summary><b>🌐 Data spaces</b> — 2 repos</summary>
+<summary><b>🌐 Data spaces</b> — 3 repos</summary>
 
 A data space platform on a **frozen** [Eclipse Dataspace Components](https://github.com/eclipse-edc) base:
 every image is built against an immutable copy of EDC derived from a git tag, and a reproducible
@@ -82,10 +83,11 @@ scenario runs on kind and Argo CD with data paths that speak Data Plane Signalin
 | Repo | Stack | What it is |
 |---|---|---|
 | [Connector](https://github.com/teo-devops/Connector) *(fork)* | `eclipse-edc` · `java` | Fork of eclipse-edc/Connector with the base frozen at freeze/v1.0.0-RC1-1: version derived from the git tag, adapted autodoc and signing |
+| [dataspace-tck](https://github.com/teo-devops/dataspace-tck) | `argocd` · `dataspace-protocol` · `dcp` | Interoperability check for data space connectors: joins the data space as a participant and tests DSP 2025-1, DCP and data transfers, with evidence and nothing retained. Not an official TCK. |
 | [IdentityHub](https://github.com/teo-devops/IdentityHub) *(fork)* | `eclipse-edc` · `java` | Fork of eclipse-edc/IdentityHub with the base frozen at freeze/v1.0.0-RC1-1: same version derivation as the Connector |
 
 The rest of the platform (the umbrella with the frozen Maven packages, launchers, Go data planes,
-the dsgen generator and its scenarios, the interoperability TCK, the freezer and agent skills) is
+the dsgen generator and its scenarios, the freezer and agent skills) is
 **private**. Sponsors get reproducible labs of the platform in **dataspace-labs**.
 
 </details>
