@@ -7,6 +7,7 @@
 | Line | What I can show | Where |
 |---|---|---|
 | **Platform** | Kubernetes and Proxmox clusters from bare metal, with GitOps, IaC, tested backups and real changes written up as audit reports | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
+| **Agentic AI** | ReelCrew: an end-to-end, open-source platform where a crew of agents turns a brief into social videos, with people approving every step | *private, open source soon* |
 | **AI and MLOps** | Declarative agents with MCP and A2A, and a closed continuous-training loop on GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
 | **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · [dataspace-tck](https://github.com/teo-devops/dataspace-tck) |
 
@@ -67,6 +68,7 @@ Each area is a filterable topic and a browsable list.
 | 🏗️ **IaC** | 3 | [list](https://github.com/stars/teo-devops/lists/iac) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-iac&type=repositories) |
 | 🏠 **Homelab** | 1 | [list](https://github.com/stars/teo-devops/lists/homelab) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-homelab&type=repositories) |
 | 🤖 **AI engineering** | 4 | [list](https://github.com/stars/teo-devops/lists/ai-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-ai-engineering&type=repositories) |
+| 🧠 **Agentic AI** | private | coming soon |
 | 📈 **ML and MLOps** | 7 | [list](https://github.com/stars/teo-devops/lists/mlops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-mlops&type=repositories) |
 | 🗄️ **Data engineering** | 5 | [list](https://github.com/stars/teo-devops/lists/data-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-data-engineering&type=repositories) |
 | 🔧 **DevOps** | 4 | [list](https://github.com/stars/teo-devops/lists/devops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-devops&type=repositories) |
@@ -143,11 +145,20 @@ AI agents as a platform: declarative, with MCP and A2A, observable and deployed 
 | [kagent](https://github.com/teo-devops/kagent) *(fork)* | `ai-agents` · `kubernetes` | Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord |
 | [mcp_pg_admin_docker](https://github.com/teo-devops/mcp_pg_admin_docker) | `docker` · `mcp` · `model-context-protocol` | Dockerized PostgreSQL and pgAdmin lab for teaching integration over the Model Context Protocol |
 
-**Private: studio-agents**, a multi-agent video production platform. A brief goes in, and a team of
-agents built with the Claude Agent SDK (direction, editing, colour, sound, graphics, generative AI, copy
-and QA) turns it into videos ready for each social network, with people approving every step. Temporal
-orchestrates, the material lives in bronze/silver/gold layers on lakeFS, and the edit is delivered as
-OpenTimelineIO.
+</details>
+
+<details>
+<summary><b>🧠 Agentic AI</b> — private for now</summary>
+
+Products where a team of agents does real work end to end, with people approving the decisions that matter.
+
+**ReelCrew** *(private, open source soon, Apache-2.0)*: an end-to-end agentic platform for social video.
+A brief goes in, and a crew of agents built with the Claude Agent SDK (direction, production, editing,
+colour, sound, graphics, voice, generative AI, copy and QA) turns it into a master for each network, with
+people approving every creative milestone. Temporal orchestrates, media is versioned in bronze/silver/gold
+layers on lakeFS, the edit is delivered as OpenTimelineIO and generation runs on your own GPU by default.
+
+`Claude Agent SDK` · `MCP` · `Temporal` · `lakeFS` · `OpenTimelineIO` · `ComfyUI` · `ffmpeg` · `Next.js` · `Kubernetes`
 
 </details>
 
