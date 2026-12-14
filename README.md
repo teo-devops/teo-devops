@@ -1,17 +1,17 @@
-## Platform engineer · Data spaces
+## Platform & AI engineer
 
-**I build and test data space platforms end to end: from the Eclipse EDC base to the data that arrives.**
-Construyo y pruebo plataformas de espacios de datos de punta a punta, y opero los clústeres Kubernetes sobre bare metal en los que corren.
+**I design, build and document platforms that run for real: Kubernetes on bare metal with GitOps and IaC, MLOps and AI agents, and data spaces on Eclipse EDC.**
+Diseño, construyo y documento plataformas: Kubernetes sobre bare metal con GitOps e IaC, MLOps y agentes de IA, y espacios de datos con EDC, que hoy son mi foco principal.
 
 [📘 Casebook](https://teo-devops.github.io/platform-casebook/) · [💼 LinkedIn](https://www.linkedin.com/in/mateogilmartinez/) · [💚 Sponsor](https://github.com/sponsors/teo-devops) · [🧪 dataspace-labs](https://github.com/dataspace-labs)
 
-| Lo que puedo demostrar | Dónde |
-|---|---|
-| Una plataforma EDC completa (identidad DCP, tres vías de datos, catálogo federado) que se levanta con un comando y pasa sus pruebas | dataspace-labs |
-| Un TCK propio de interoperabilidad: DSP 2025-1, DCP 1.0 y que el dato llega entero | dataspace-tck |
-| Cambios reales de plataforma escritos como informes de auditoría, con runbooks y labs | [platform-casebook](https://github.com/teo-devops/platform-casebook) |
+| Línea | Lo que puedo demostrar | Dónde |
+|---|---|---|
+| **Plataforma** | Clústeres Kubernetes y Proxmox desde bare metal, con GitOps, IaC, backups probados y cambios reales escritos como informes de auditoría | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
+| **IA y MLOps** | Agentes declarativos con MCP y A2A, y un ciclo de reentrenamiento continuo cerrado sobre GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
+| **Espacios de datos** | Una plataforma EDC completa (identidad DCP, tres vías de datos, catálogo federado) que se levanta con un comando, y un TCK propio de interoperabilidad | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
 
-`EDC` · `DSP 2025-1` · `DCP` · `Go` · `Java` · `Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · MSc Big Data & AI (en curso)
+`Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc Big Data & AI (en curso)
 
 ---
 
@@ -41,22 +41,21 @@ Una plataforma propia sobre [Eclipse Dataspace Components](https://github.com/ec
 
 </details>
 
-### 💚 Apoya el proyecto o trabaja conmigo
+### 💚 Apoya el trabajo o trabaja conmigo
 
 - **[GitHub Sponsors](https://github.com/sponsors/teo-devops)** paga el servidor del TCK y el tiempo para seguir las versiones de DSP y DCP. Desde 15 $/mes tienes acceso a **dataspace-labs**: espacios de datos reproducibles en kind (EDC, identidad DCP y las tres vías de datos) y los casos nuevos del TCK antes de que sean públicos. El dinero nunca cambia lo que comprueba el TCK.
-- **Consultoría con alcance y precio cerrados:** comprobación de interoperabilidad de tu conector, revisión de arquitectura de tu espacio de datos, taller práctico de EDC o revisión de plataforma (Kubernetes, GitOps, backups). Sin guardias ni bolsas de horas. Escríbeme por [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
+- **Consultoría con alcance y precio cerrados:** revisión de plataforma (Kubernetes, GitOps, IaC, backups), revisión de MLOps o de plataformas de agentes, comprobación de interoperabilidad de un conector, revisión de arquitectura de un espacio de datos y talleres prácticos. Sin guardias ni bolsas de horas. Escríbeme por [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
 
 ---
 
 ### Destacados
 
 - **[platform-casebook](https://github.com/teo-devops/platform-casebook)** — Real platform-engineering changes (Kubernetes, bare metal, Proxmox, IaC, MLOps) written as audit and consulting reports, with runbooks and labs to repeat them.
+- **[platform-proxmox](https://github.com/teo-devops/platform-proxmox)** — From bare metal to a Proxmox VE cluster of 2..N nodes with one Ansible inventory: unattended install, ZFS, network with rollback, cluster, QDevice, backups. Beta.
+- **[pve-platform-iac](https://github.com/teo-devops/pve-platform-iac)** — GitOps self-service VMs for in-house teams on Proxmox VE: YAML requests → reviewed PR → Terraform (bpg/proxmox) + Ansible. Beta.
 - **[agent-platform](https://github.com/teo-devops/agent-platform)** — Agentes declarativos (un agent.yaml) sobre ADK, LangGraph y LangChain; MCP, A2A, kagent y MLflow como backend de AgentOps
 - **[mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform)** — Tool-agnostic MLOps platform demonstrating a closed continuous-training loop on kind (GitOps, registry, serving, drift-driven retraining)
 - **[Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs)** — Plano de control GitOps multi-tenant con Argo CD sobre Kubernetes bare-metal
-- **[NYC-Spark-Mobility](https://github.com/teo-devops/NYC-Spark-Mobility)** — Lab distribuido NYC Taxi con arquitectura medallion, Spark 3.5 y tracking en MLflow
-- **[Kubernetes-Backup-Tool](https://github.com/teo-devops/Kubernetes-Backup-Tool)** — Despliegue de Velero en cualquier cluster Kubernetes con MinIO externo como backend S3
-- **[adk-agent-workflow](https://github.com/teo-devops/adk-agent-workflow)** — Labs de Google ADK: de un agente simple a workflows deterministas y multi-agente
 
 ### Repositorios por área
 
@@ -65,13 +64,13 @@ Cada área es un topic filtrable y una lista navegable.
 | Área | Repos | Explorar |
 |---|---|---|
 | 🌐 **Dataspaces** | 2 | [lista](https://github.com/stars/teo-devops/lists/dataspaces) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-dataspaces&type=repositories) |
-| 🏠 **Homelab** | 1 | [lista](https://github.com/stars/teo-devops/lists/homelab) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-homelab&type=repositories) |
-| ☸️ **Kubernetes** | 5 | [lista](https://github.com/stars/teo-devops/lists/kubernetes) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-kubernetes&type=repositories) |
-| 📈 **MLOps** | 7 | [lista](https://github.com/stars/teo-devops/lists/mlops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-mlops&type=repositories) |
-| 🗄️ **Data Engineering** | 5 | [lista](https://github.com/stars/teo-devops/lists/data-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-data-engineering&type=repositories) |
-| 🤖 **AI Engineering** | 3 | [lista](https://github.com/stars/teo-devops/lists/ai-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-ai-engineering&type=repositories) |
-| 🔧 **DevOps** | 4 | [lista](https://github.com/stars/teo-devops/lists/devops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-devops&type=repositories) |
+| ☸️ **Kubernetes y plataforma** | 5 | [lista](https://github.com/stars/teo-devops/lists/kubernetes) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-kubernetes&type=repositories) |
 | 🏗️ **IaC** | 3 | [lista](https://github.com/stars/teo-devops/lists/iac) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-iac&type=repositories) |
+| 🏠 **Homelab** | 1 | [lista](https://github.com/stars/teo-devops/lists/homelab) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-homelab&type=repositories) |
+| 🤖 **AI Engineering** | 4 | [lista](https://github.com/stars/teo-devops/lists/ai-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-ai-engineering&type=repositories) |
+| 📈 **ML y MLOps** | 7 | [lista](https://github.com/stars/teo-devops/lists/mlops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-mlops&type=repositories) |
+| 🗄️ **Data Engineering** | 5 | [lista](https://github.com/stars/teo-devops/lists/data-engineering) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-data-engineering&type=repositories) |
+| 🔧 **DevOps** | 4 | [lista](https://github.com/stars/teo-devops/lists/devops) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-devops&type=repositories) |
 | 🧪 **Testing** | 3 | [lista](https://github.com/stars/teo-devops/lists/testing) · [topic](https://github.com/search?q=user%3Ateo-devops%20topic%3Aarea-testing&type=repositories) |
 
 <details>
@@ -94,19 +93,9 @@ en Go, el generador dsgen y sus MVP, el TCK de interoperabilidad, freezer y skil
 </details>
 
 <details>
-<summary><b>🏠 Homelab</b> — 1 repos</summary>
+<summary><b>☸️ Kubernetes y plataforma</b> — 5 repos</summary>
 
-Laboratorios en casa sobre hardware propio, construidos por fases y explicados para aprender:
-del sistema operativo a GitOps, con cada decisión de diseño documentada.
-
-| Repo | Stack | Qué es |
-|---|---|---|
-| [rpi-k3s-homelab](https://github.com/teo-devops/rpi-k3s-homelab) | `ansible` · `cilium` · `fluxcd` | Clúster K3s educativo sobre 3 Raspberry Pi distintas (8/4/2 GB): Ansible, Cilium, Flux, SOPS y una guía paso a paso en español |
-
-</details>
-
-<details>
-<summary><b>☸️ Kubernetes</b> — 5 repos</summary>
+Clústeres que se operan de verdad: GitOps con Argo CD, backups con restauración probada, observabilidad, y los cambios reales escritos como casos de auditoría.
 
 | Repo | Stack | Qué es |
 |---|---|---|
@@ -119,13 +108,59 @@ del sistema operativo a GitOps, con cada decisión de diseño documentada.
 </details>
 
 <details>
-<summary><b>📈 MLOps</b> — 7 repos</summary>
+<summary><b>🏗️ IaC</b> — 3 repos</summary>
+
+De bare metal a un clúster Proxmox con un inventario de Ansible, y VMs de autoservicio por PR con Terraform.
 
 | Repo | Stack | Qué es |
 |---|---|---|
+| [azure-infra](https://github.com/teo-devops/azure-infra) | `ansible` · `azure` · `hcl` | Infraestructura Azure con Terraform y provisioning con Ansible |
+| [platform-proxmox](https://github.com/teo-devops/platform-proxmox) | `ansible` · `bare-metal` · `homelab` | From bare metal to a Proxmox VE cluster of 2..N nodes with one Ansible inventory: unattended install, ZFS, network with rollback, cluster, QDevice, backups. Beta. |
+| [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) | `ansible` · `github-actions` · `gitops` | GitOps self-service VMs for in-house teams on Proxmox VE: YAML requests → reviewed PR → Terraform (bpg/proxmox) + Ansible. Beta. |
+
+</details>
+
+<details>
+<summary><b>🏠 Homelab</b> — 1 repos</summary>
+
+Laboratorios en casa sobre hardware propio, construidos por fases y explicados para aprender:
+del sistema operativo a GitOps, con cada decisión de diseño documentada.
+
+| Repo | Stack | Qué es |
+|---|---|---|
+| [rpi-k3s-homelab](https://github.com/teo-devops/rpi-k3s-homelab) | `ansible` · `cilium` · `fluxcd` | Clúster K3s educativo sobre 3 Raspberry Pi distintas (8/4/2 GB): Ansible, Cilium, Flux, SOPS y una guía paso a paso en español |
+
+</details>
+
+<details>
+<summary><b>🤖 AI Engineering</b> — 4 repos</summary>
+
+Agentes de IA como plataforma: declarativos, con MCP y A2A, observables y desplegados en Kubernetes.
+
+| Repo | Stack | Qué es |
+|---|---|---|
+| [adk-agent-workflow](https://github.com/teo-devops/adk-agent-workflow) | `ai-agents` · `gemini` · `google-adk` | Labs de Google ADK: de un agente simple a workflows deterministas y multi-agente |
 | [agent-platform](https://github.com/teo-devops/agent-platform) | `a2a` · `agentops` · `ai-agents` | Agentes declarativos (un agent.yaml) sobre ADK, LangGraph y LangChain; MCP, A2A, kagent y MLflow como backend de AgentOps |
+| [kagent](https://github.com/teo-devops/kagent) *(fork)* | `ai-agents` · `kubernetes` | Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord |
+| [mcp_pg_admin_docker](https://github.com/teo-devops/mcp_pg_admin_docker) | `docker` · `mcp` · `model-context-protocol` | Lab dockerizado de PostgreSQL y pgAdmin para ensenar integracion via Model Context Protocol |
+
+**En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
+equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
+lo convierte en vídeos listos para cada red social, con personas aprobando en cada paso. Temporal coordina,
+el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
+
+</details>
+
+<details>
+<summary><b>📈 ML y MLOps</b> — 7 repos</summary>
+
+Del notebook al ciclo de reentrenamiento continuo: tracking, registro, serving y detección de deriva.
+
+| Repo | Stack | Qué es |
+|---|---|---|
 | [book_app.ai](https://github.com/teo-devops/book_app.ai) | `jupyter` · `machine-learning` · `python` | Proyecto de ML sobre libros: notebooks de exploracion y codigo fuente en src |
 | [fashion_app_cnn](https://github.com/teo-devops/fashion_app_cnn) | `cnn` · `computer-vision` · `deep-learning` | Clasificacion de imagenes de moda con redes convolucionales |
+| [LaSalle_Estadistica](https://github.com/teo-devops/LaSalle_Estadistica) *(fork)* | `jupyter` · `python` · `statistics` | Cuadernos de Estadística del Máster en Big Data (La Salle): ocho sesiones y prácticas en Python |
 | [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) | `argo-workflows` · `argocd` · `continuous-training` | Tool-agnostic MLOps platform demonstrating a closed continuous-training loop on kind (GitOps, registry, serving, drift-driven retraining) |
 | [NYC-Spark-Mobility](https://github.com/teo-devops/NYC-Spark-Mobility) | `docker` · `medallion-architecture` · `mlflow` | Lab distribuido NYC Taxi con arquitectura medallion, Spark 3.5 y tracking en MLflow |
 | [spark_ML](https://github.com/teo-devops/spark_ML) | `jupyter` · `machine-learning` · `mllib` | Machine learning distribuido con Spark MLlib en notebooks |
@@ -147,22 +182,6 @@ del sistema operativo a GitOps, con cada decisión de diseño documentada.
 </details>
 
 <details>
-<summary><b>🤖 AI Engineering</b> — 3 repos</summary>
-
-| Repo | Stack | Qué es |
-|---|---|---|
-| [adk-agent-workflow](https://github.com/teo-devops/adk-agent-workflow) | `ai-agents` · `gemini` · `google-adk` | Labs de Google ADK: de un agente simple a workflows deterministas y multi-agente |
-| [kagent](https://github.com/teo-devops/kagent) *(fork)* | `ai-agents` · `kubernetes` | Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord |
-| [mcp_pg_admin_docker](https://github.com/teo-devops/mcp_pg_admin_docker) | `docker` · `mcp` · `model-context-protocol` | Lab dockerizado de PostgreSQL y pgAdmin para ensenar integracion via Model Context Protocol |
-
-**En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
-equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
-lo convierte en vídeos listos para cada red social, con personas aprobando en cada paso. Temporal coordina,
-el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
-
-</details>
-
-<details>
 <summary><b>🔧 DevOps</b> — 4 repos</summary>
 
 | Repo | Stack | Qué es |
@@ -171,17 +190,6 @@ el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entreg
 | [minIO-docker](https://github.com/teo-devops/minIO-docker) | `docker` · `minio` · `object-storage` | Stack MinIO dockerizado como almacenamiento S3 compatible para labs |
 | [nginx-crash-course](https://github.com/teo-devops/nginx-crash-course) | `load-balancing` · `nginx` · `reverse-proxy` | Curso practico de Nginx: reverse proxy, load balancing y TLS |
 | [todo-list-aws](https://github.com/teo-devops/todo-list-aws) | `aws` · `ci-cd` · `jenkins` | API ToDo serverless en AWS SAM con pipelines CI/CD en Jenkins |
-
-</details>
-
-<details>
-<summary><b>🏗️ IaC</b> — 3 repos</summary>
-
-| Repo | Stack | Qué es |
-|---|---|---|
-| [azure-infra](https://github.com/teo-devops/azure-infra) | `ansible` · `azure` · `hcl` | Infraestructura Azure con Terraform y provisioning con Ansible |
-| [platform-proxmox](https://github.com/teo-devops/platform-proxmox) | `ansible` · `bare-metal` · `homelab` | From bare metal to a Proxmox VE cluster of 2..N nodes with one Ansible inventory: unattended install, ZFS, network with rollback, cluster, QDevice, backups. Beta. |
-| [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) | `ansible` · `github-actions` · `gitops` | GitOps self-service VMs for in-house teams on Proxmox VE: YAML requests → reviewed PR → Terraform (bpg/proxmox) + Ansible. Beta. |
 
 </details>
 
