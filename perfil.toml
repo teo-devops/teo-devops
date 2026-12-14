@@ -20,7 +20,7 @@ cabecera = """
 |---|---|---|
 | **Platform** | Kubernetes and Proxmox clusters from bare metal, with GitOps, IaC, tested backups and real changes written up as audit reports | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
 | **AI and MLOps** | Declarative agents with MCP and A2A, and a closed continuous-training loop on GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
-| **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
+| **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · [dataspace-tck](https://github.com/teo-devops/dataspace-tck) |
 
 `Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc in Big Data & AI (in progress)
 """
@@ -38,7 +38,7 @@ My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc
 | **Runtimes** | Control plane, IdentityHub and credential issuer, one image each |
 | **Data planes in Go** | Envoy Gateway (PULL) and Bento (PUSH and PULL) over Data Plane Signaling |
 | **dsgen** | A complete data space from a single YAML file |
-| **dataspace-tck** | Test your connector without deploying a second one: protocol, credentials, and the data arriving whole |
+| **[dataspace-tck](https://github.com/teo-devops/dataspace-tck)** | Test your connector without deploying a second one: protocol, credentials, and the data arriving whole |
 | **GitOps** | Every piece is an Argo CD workload on [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
 
 `Go` · `Java` · `Python` · `Kubernetes` · `Argo CD` · `DSP 2025-1` · `DCP`
@@ -61,7 +61,7 @@ My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc
 """
 
 # Los destacados, en orden. La descripción sale del repo.
-destacados = ["platform-casebook", "platform-proxmox", "pve-platform-iac", "agent-platform", "mlops-ct-platform", "Argo-cd-Labs"]
+destacados = ["dataspace-tck", "platform-casebook", "platform-proxmox", "pve-platform-iac", "agent-platform", "mlops-ct-platform", "Argo-cd-Labs"]
 
 # Las áreas, en el orden en que se listan. La clave es el topic sin el prefijo `area-`.
 # Un área que exista como topic y no esté aquí se añade al final con su nombre en crudo.
@@ -75,7 +75,7 @@ scenario runs on kind and Argo CD with data paths that speak Data Plane Signalin
 """
 nota = """
 The rest of the platform (the umbrella with the frozen Maven packages, launchers, Go data planes,
-the dsgen generator and its scenarios, the interoperability TCK, the freezer and agent skills) is
+the dsgen generator and its scenarios, the freezer and agent skills) is
 **private**. Sponsors get reproducible labs of the platform in **dataspace-labs**.
 """
 
