@@ -54,10 +54,9 @@ My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc
 
 </details>
 
-### 💚 Support the work, or work with me
+### 💚 Support the work
 
 - **[GitHub Sponsors](https://github.com/sponsors/teo-devops)** pays for the TCK's server and the time to keep up with DSP and DCP. From $15/month you get access to **dataspace-labs**: reproducible data spaces in kind (EDC, DCP identity, three data paths) and new TCK cases before they are public. Money never changes what the TCK checks.
-- **Consulting with a fixed scope and price:** platform reviews (Kubernetes, GitOps, IaC, backups), MLOps and agent platform reviews, connector interoperability checks, data space architecture reviews, and hands-on workshops. No on-call, no hour banks. Reach me on [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
 """
 
 # Los destacados, en orden. La descripción sale del repo.
