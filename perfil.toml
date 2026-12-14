@@ -12,53 +12,52 @@ topics_ocultos = ["dataspaces", "master-bigdata", "learning", "teaching"]
 cabecera = """
 ## Platform & AI engineer
 
-**I design, build and document platforms that run for real: Kubernetes on bare metal with GitOps and IaC, MLOps and AI agents, and data spaces on Eclipse EDC.**
-Diseño, construyo y documento plataformas: Kubernetes sobre bare metal con GitOps e IaC, MLOps y agentes de IA, y espacios de datos con EDC, que hoy son mi foco principal.
+**I design, build and document platforms that run for real: Kubernetes on bare metal with GitOps and IaC, MLOps and AI agents, and data spaces on Eclipse EDC, my main focus today.**
 
 [📘 Casebook](https://teo-devops.github.io/platform-casebook/) · [💼 LinkedIn](https://www.linkedin.com/in/mateogilmartinez/) · [💚 Sponsor](https://github.com/sponsors/teo-devops) · [🧪 dataspace-labs](https://github.com/dataspace-labs)
 
-| Línea | Lo que puedo demostrar | Dónde |
+| Line | What I can show | Where |
 |---|---|---|
-| **Plataforma** | Clústeres Kubernetes y Proxmox desde bare metal, con GitOps, IaC, backups probados y cambios reales escritos como informes de auditoría | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
-| **IA y MLOps** | Agentes declarativos con MCP y A2A, y un ciclo de reentrenamiento continuo cerrado sobre GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
-| **Espacios de datos** | Una plataforma EDC completa (identidad DCP, tres vías de datos, catálogo federado) que se levanta con un comando, y un TCK propio de interoperabilidad | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
+| **Platform** | Kubernetes and Proxmox clusters from bare metal, with GitOps, IaC, tested backups and real changes written up as audit reports | [platform-casebook](https://github.com/teo-devops/platform-casebook) · [platform-proxmox](https://github.com/teo-devops/platform-proxmox) · [pve-platform-iac](https://github.com/teo-devops/pve-platform-iac) · [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
+| **AI and MLOps** | Declarative agents with MCP and A2A, and a closed continuous-training loop on GitOps | [agent-platform](https://github.com/teo-devops/agent-platform) · [mlops-ct-platform](https://github.com/teo-devops/mlops-ct-platform) |
+| **Data spaces** | A complete EDC platform (DCP identity, three data paths, federated catalog) that comes up with one command, and my own interoperability TCK | [dataspace-labs](https://github.com/dataspace-labs) · dataspace-tck |
 
-`Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc Big Data & AI (en curso)
+`Kubernetes` · `Argo CD` · `Cilium` · `Terraform` · `Ansible` · `Proxmox` · `MLflow` · `MCP` · `EDC` · `DSP` · `DCP` · `Go` · `Java` · `Python` · MSc in Big Data & AI (in progress)
 """
 
 # Bloque bajo la cabecera para el proyecto en foco. Puede describir trabajo privado:
 # enlaza solo a lo público.
 foco = """
-### 🌐 En foco: una plataforma de dataspaces, de la base de EDC al dato que llega
+### 🌐 In focus: a data space platform, from the EDC base to the data that arrives
 
-Una plataforma propia sobre [Eclipse Dataspace Components](https://github.com/eclipse-edc): parte de los forks públicos de EDC y añade las adaptaciones, la infraestructura y la puesta en marcha.
+My own platform on [Eclipse Dataspace Components](https://github.com/eclipse-edc): it starts from the public EDC forks and adds the adaptations, the infrastructure and the deployment.
 
-| Pieza | Qué aporta |
+| Piece | What it brings |
 |---|---|
-| **Base EDC congelada** | [Connector](https://github.com/teo-devops/Connector) e [IdentityHub](https://github.com/teo-devops/IdentityHub), reproducibles desde un tag de git |
-| **Runtimes** | Control plane, IdentityHub y emisor de credenciales, una imagen cada uno |
-| **Data planes en Go** | Envoy Gateway (PULL) y Bento (PUSH y PULL) sobre Data Plane Signaling |
-| **dsgen** | Un dataspace completo a partir de un único YAML |
-| **dataspace-tck** | Prueba tu conector sin montar otro: protocolo, credenciales y que el dato llega entero |
-| **GitOps** | Cada pieza es un workload de Argo CD sobre [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
+| **Frozen EDC base** | [Connector](https://github.com/teo-devops/Connector) and [IdentityHub](https://github.com/teo-devops/IdentityHub), reproducible from a git tag |
+| **Runtimes** | Control plane, IdentityHub and credential issuer, one image each |
+| **Data planes in Go** | Envoy Gateway (PULL) and Bento (PUSH and PULL) over Data Plane Signaling |
+| **dsgen** | A complete data space from a single YAML file |
+| **dataspace-tck** | Test your connector without deploying a second one: protocol, credentials, and the data arriving whole |
+| **GitOps** | Every piece is an Argo CD workload on [Argo-cd-Labs](https://github.com/teo-devops/Argo-cd-Labs) |
 
 `Go` · `Java` · `Python` · `Kubernetes` · `Argo CD` · `DSP 2025-1` · `DCP`
 
 <details>
-<summary><b>dataspace-tck</b>: probar un conector de dataspace sin montar otro al lado</summary>
+<summary><b>dataspace-tck</b>: test a data space connector without deploying another one next to it</summary>
 
-- Entra en el dataspace con **identidad propia** (`did:web` y credenciales DCP) y hace de consumidor o de proveedor de tu conector.
-- Comprueba el protocolo, las credenciales, la negociación y la transferencia PULL/PUSH, y que **el dato llega entero y deja de llegar al terminar**.
-- Web guiada, CLI con informe JUnit para CI y API. **No guarda datos** ni muestra secretos.
+- It joins the data space with **its own identity** (`did:web` and DCP credentials) and acts as the consumer or the provider of your connector.
+- It checks the protocol, the credentials, the negotiation and the PULL/PUSH transfer, and that **the data arrives whole and stops arriving when the transfer ends**.
+- Guided web UI, a CLI with a JUnit report for CI, and an API. **It keeps no data** and shows no secrets.
 
-*Es una comprobación de interoperabilidad, no un TCK oficial: no está afiliado a la Eclipse Foundation, IDSA ni DSSC.*
+*An interoperability check, not an official TCK: not affiliated with the Eclipse Foundation, IDSA or DSSC.*
 
 </details>
 
-### 💚 Apoya el trabajo o trabaja conmigo
+### 💚 Support the work, or work with me
 
-- **[GitHub Sponsors](https://github.com/sponsors/teo-devops)** paga el servidor del TCK y el tiempo para seguir las versiones de DSP y DCP. Desde 15 $/mes tienes acceso a **dataspace-labs**: espacios de datos reproducibles en kind (EDC, identidad DCP y las tres vías de datos) y los casos nuevos del TCK antes de que sean públicos. El dinero nunca cambia lo que comprueba el TCK.
-- **Consultoría con alcance y precio cerrados:** revisión de plataforma (Kubernetes, GitOps, IaC, backups), revisión de MLOps o de plataformas de agentes, comprobación de interoperabilidad de un conector, revisión de arquitectura de un espacio de datos y talleres prácticos. Sin guardias ni bolsas de horas. Escríbeme por [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
+- **[GitHub Sponsors](https://github.com/sponsors/teo-devops)** pays for the TCK's server and the time to keep up with DSP and DCP. From $15/month you get access to **dataspace-labs**: reproducible data spaces in kind (EDC, DCP identity, three data paths) and new TCK cases before they are public. Money never changes what the TCK checks.
+- **Consulting with a fixed scope and price:** platform reviews (Kubernetes, GitOps, IaC, backups), MLOps and agent platform reviews, connector interoperability checks, data space architecture reviews, and hands-on workshops. No on-call, no hour banks. Reach me on [LinkedIn](https://www.linkedin.com/in/mateogilmartinez/).
 """
 
 # Los destacados, en orden. La descripción sale del repo.
@@ -68,64 +67,64 @@ destacados = ["platform-casebook", "platform-proxmox", "pve-platform-iac", "agen
 # Un área que exista como topic y no esté aquí se añade al final con su nombre en crudo.
 [areas.dataspaces]
 emoji = "🌐"
-nombre = "Dataspaces"
+nombre = "Data spaces"
 intro = """
-Una plataforma de dataspace con la base de [Eclipse Dataspace Components](https://github.com/eclipse-edc)
-**congelada**: cada imagen se construye contra una copia inmutable de EDC derivada del tag de git,
-y un escenario MVD reproducible sobre KinD y Argo CD con dos vías de datos (Envoy Gateway PULL,
-Bento PUSH) que hablan Data Plane Signaling.
+A data space platform on a **frozen** [Eclipse Dataspace Components](https://github.com/eclipse-edc) base:
+every image is built against an immutable copy of EDC derived from a git tag, and a reproducible
+scenario runs on kind and Argo CD with data paths that speak Data Plane Signaling.
 """
 nota = """
-El resto de la plataforma —umbrella con los paquetes Maven congelados, launchers, data planes
-en Go, el generador dsgen y sus MVP, el TCK de interoperabilidad, freezer y skills de agente— está
-**en privado**. Los patrocinadores tienen labs reproducibles de la plataforma en **dataspace-labs**.
+The rest of the platform (the umbrella with the frozen Maven packages, launchers, Go data planes,
+the dsgen generator and its scenarios, the interoperability TCK, the freezer and agent skills) is
+**private**. Sponsors get reproducible labs of the platform in **dataspace-labs**.
 """
 
 [areas.kubernetes]
 emoji = "☸️"
-nombre = "Kubernetes y plataforma"
+nombre = "Kubernetes and platform"
 intro = """
-Clústeres que se operan de verdad: GitOps con Argo CD, backups con restauración probada, observabilidad, y los cambios reales escritos como casos de auditoría.
+Clusters run for real: GitOps with Argo CD, backups with tested restores, observability, and real changes written up as audit cases.
 """
 
 [areas.iac]
 emoji = "🏗️"
 nombre = "IaC"
 intro = """
-De bare metal a un clúster Proxmox con un inventario de Ansible, y VMs de autoservicio por PR con Terraform.
+From bare metal to a Proxmox cluster with one Ansible inventory, and self-service VMs by pull request with Terraform.
 """
 
 [areas.homelab]
 emoji = "🏠"
 nombre = "Homelab"
 intro = """
-Laboratorios en casa sobre hardware propio, construidos por fases y explicados para aprender:
-del sistema operativo a GitOps, con cada decisión de diseño documentada.
+Labs on my own hardware, built in phases and explained for learning: from the operating system
+to GitOps, with every design decision written down.
 """
 
 [areas.ai-engineering]
 emoji = "🤖"
-nombre = "AI Engineering"
+nombre = "AI engineering"
 intro = """
-Agentes de IA como plataforma: declarativos, con MCP y A2A, observables y desplegados en Kubernetes.
+AI agents as a platform: declarative, with MCP and A2A, observable and deployed on Kubernetes.
 """
 nota = """
-**En privado: studio-agents** — una plataforma de producción audiovisual multi-agente. Un brief entra y un
-equipo de agentes con Claude Agent SDK (dirección, montaje, color, sonido, grafismo, IA generativa, copy y QA)
-lo convierte en vídeos listos para cada red social, con personas aprobando en cada paso. Temporal coordina,
-el material vive en capas bronze/silver/gold sobre lakeFS y el montaje se entrega como OpenTimelineIO.
+**Private: studio-agents**, a multi-agent video production platform. A brief goes in, and a team of
+agents built with the Claude Agent SDK (direction, editing, colour, sound, graphics, generative AI, copy
+and QA) turns it into videos ready for each social network, with people approving every step. Temporal
+orchestrates, the material lives in bronze/silver/gold layers on lakeFS, and the edit is delivered as
+OpenTimelineIO.
 """
 
 [areas.mlops]
 emoji = "📈"
-nombre = "ML y MLOps"
+nombre = "ML and MLOps"
 intro = """
-Del notebook al ciclo de reentrenamiento continuo: tracking, registro, serving y detección de deriva.
+From the notebook to the continuous-training loop: tracking, registry, serving and drift detection.
 """
 
 [areas.data-engineering]
 emoji = "🗄️"
-nombre = "Data Engineering"
+nombre = "Data engineering"
 
 [areas.devops]
 emoji = "🔧"
